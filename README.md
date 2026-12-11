@@ -10,7 +10,7 @@
 -  Interested in Artificial Intelligence and Automation
 -  Based in Morocco
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 ### Mobile Development
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
