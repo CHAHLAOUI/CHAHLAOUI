@@ -28,4 +28,9 @@
   <img src="https://cdn.simpleicons.org/linux/FCC624" width="20" alt=""> Linux
 </p><h3>AI &amp; Automation</h3>
 <p>🤖 OpenAI &nbsp;·&nbsp; 🕸️ LangGraph &nbsp;·&nbsp; 🔎 OCR</p><h2>Connect with Me</h2>
-<p><a href="https://www.linkedin.com/in/abdessalam-chahlaoui-b450b8268/">LinkedIn · Abdessalam Chahlaoui</a></p>
+<p>
+  <a href="https://www.linkedin.com/in/abdessalam-chahlaoui-b450b8268/">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="25" height="25" align="center" alt="LinkedIn" />
+    &nbsp;Abdessalam Chahlaoui
+  </a>
+</p>
