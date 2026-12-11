@@ -1,50 +1,32 @@
-# Hi there, I'm Chahlaoui 
-
-### Full-Stack Mobile Developer | AI & Automation
-
-##  About Me
-
--  1337 Coding School Alumni — 42 Network
--  Passionate about mobile application development
--  Building scalable backend systems and REST APIs
--  Interested in Artificial Intelligence and Automation
--  Based in Morocco
-
-##  Tech Stack
-
-### Mobile Development
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-
-### Backend Development
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-
-### Databases
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-
-### DevOps & Tools
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-### AI & Automation
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
-![OCR](https://img.shields.io/badge/OCR-555555?style=for-the-badge)
-
-##  Featured Projects
-
-| Project | Description | Stack |
-|---|---|---|
-| SmartExpense | AI-powered personal expense tracker | Flutter, FastAPI, OCR |
-| Djaj | Poultry marketplace and farm management | Flutter, NestJS, PostgreSQL |
-| ActivityHub | Activity management platform | React, NestJS, Socket.IO |
-
-##  Connect with Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdessalam-chahlaoui-b450b8268/)
+Hi there, I'm Chahlaoui
+Full-Stack Mobile Developer | AI & Automation
+About Me
+- 1337 Coding School Alumni — 42 Network
+- Passionate about mobile application development
+- Building scalable backend systems and REST APIs
+- Interested in Artificial Intelligence and Automation
+- Based in Morocco
+Tech Stack
+Mobile Development
+<img src="https://cdn.simpleicons.org/flutter/54C5F8" width="22" alt=""> Flutter   ·  
+<img src="https://cdn.simpleicons.org/dart/0175C2" width="22" alt=""> Dart
+Backend Development
+<img src="https://cdn.simpleicons.org/nestjs/E0234E" width="22" alt=""> NestJS   ·  
+<img src="https://cdn.simpleicons.org/fastapi/009688" width="22" alt=""> FastAPI   ·  
+<img src="https://cdn.simpleicons.org/python/3776AB" width="22" alt=""> Python   ·  
+<img src="https://cdn.simpleicons.org/typescript/3178C6" width="22" alt=""> TypeScript
+Databases
+<img src="https://cdn.simpleicons.org/postgresql/4169E1" width="22" alt=""> PostgreSQL   ·  
+<img src="https://cdn.simpleicons.org/mongodb/47A248" width="22" alt=""> MongoDB
+DevOps & Tools
+<img src="https://cdn.simpleicons.org/docker/2496ED" width="22" alt=""> Docker   ·  
+<img src="https://cdn.simpleicons.org/nginx/009639" width="22" alt=""> Nginx   ·  
+<img src="https://cdn.simpleicons.org/git/F05032" width="22" alt=""> Git   ·  
+<img src="https://cdn.simpleicons.org/linux/FCC624" width="22" alt=""> Linux
+AI & Automation
+🤖 OpenAI   ·   🕸️ LangGraph   ·   🔎 OCR
+Featured Projects
+Project	Description	Stack
+SmartExpense	AI-powered personal expense tracker	Flutter, FastAPI, OCR
+Djaj	Poultry marketplace and farm management	Flutter, NestJS, PostgreSQL
+ActivityHub	Activity management platform	React, NestJS, Socket.IO
