@@ -1,14 +1,14 @@
-# Hi there, I'm Abdessalam 👋
+# Hi there, I'm Chahlaoui 
 
 ### Full-Stack Mobile Developer | AI & Automation
 
-## 👨‍💻 About Me
+##  About Me
 
-- 🎓 1337 Coding School Alumni — 42 Network
-- 📱 Passionate about mobile application development
-- ⚙️ Building scalable backend systems and REST APIs
-- 🤖 Interested in Artificial Intelligence and Automation
-- 🌍 Based in Morocco
+-  1337 Coding School Alumni — 42 Network
+-  Passionate about mobile application development
+-  Building scalable backend systems and REST APIs
+-  Interested in Artificial Intelligence and Automation
+-  Based in Morocco
 
 ## 🛠️ Tech Stack
 
@@ -37,7 +37,7 @@
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
 ![OCR](https://img.shields.io/badge/OCR-555555?style=for-the-badge)
 
-## 🚀 Featured Projects
+##  Featured Projects
 
 | Project | Description | Stack |
 |---|---|---|
@@ -45,6 +45,6 @@
 | Djaj | Poultry marketplace and farm management | Flutter, NestJS, PostgreSQL |
 | ActivityHub | Activity management platform | React, NestJS, Socket.IO |
 
-## 📫 Connect with Me
+##  Connect with Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdessalam-chahlaoui-b450b8268/)
