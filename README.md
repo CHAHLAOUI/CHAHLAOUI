@@ -6,9 +6,7 @@
 
 <h2>Featured Projects</h2>
 
-<h3>SmartExpense</h3>
-<p>AI-powered personal expense tracker.<br>
-<strong>Stack</strong> · Flutter, FastAPI, OCR</p>
+
 
 <h3>Djaj</h3>
 <p>Poultry marketplace and farm management app.<br>
@@ -18,6 +16,9 @@
 <p>Activity management platform with real-time chat.<br>
 <strong>Stack</strong> · React, NestJS, Socket.IO</p>
 
+<h3>SmartExpense</h3>
+<p>AI-powered personal expense tracker.<br>
+<strong>Stack</strong> · Flutter, FastAPI, OCR</p>
 <h2>Tech Stack</h2>
 
 <h3>Mobile Development</h3>
