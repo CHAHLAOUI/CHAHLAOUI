@@ -31,6 +31,6 @@
 <p>
   <a href="https://www.linkedin.com/in/abdessalam-chahlaoui-b450b8268/">
     <img src="https://skillicons.dev/icons?i=linkedin" width="25" height="25" align="center" alt="LinkedIn" />
-    &nbsp;Abdessalam Chahlaoui
+    &nbsp;  ABDESSALAM CHAHLAOUI
   </a>
 </p>
